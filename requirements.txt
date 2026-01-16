@@ -1,0 +1,1 @@
+pytest --junitxaml=reports/result.xml
